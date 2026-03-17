@@ -1,0 +1,8 @@
+altair <5
+plotly-express
+country_converter
+openpyxl
+streamlit
+numpy
+pandas
+plotly-express
